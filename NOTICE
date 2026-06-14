@@ -1,0 +1,9 @@
+This product includes the Australian Grand Prix Qualifying lap-times dataset
+(data/session_laptimes.json) sourced from the Tracing Insights 2026 repository:
+
+    https://github.com/TracingInsights/2026
+
+The dataset is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is redistributed here unmodified for the purpose of running this exercise.
+
+Attribution: Tracing Insights (https://github.com/TracingInsights).
